@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# model checkpoints (large binaries: we'll attach them to a GitHub Release later)
+*.pth
